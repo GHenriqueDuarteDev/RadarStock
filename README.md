@@ -2,9 +2,11 @@
 
 ## Do que se trata esse projeto
 
-O RadarStock é um **projeto de portfólio full-stack**: um sistema de gestão de estoque pensado como produto real — painel unificado para galpões, saldos, vendas, recebimentos, inventário, alertas e relatórios exportáveis — e, ao mesmo tempo, como evidência clara de engenharia de software.
+OO RadarStock é um **sistema full-stack de gestão de estoque** desenvolvido para centralizar e simplificar a operação de armazéns e centros de distribuição. Em um único painel, a plataforma reúne controle de galpões, saldos, vendas, recebimentos, inventário, alertas em tempo real e relatórios exportáveis.
 
-O objetivo principal não é fingir um SaaS em produção comercial; é demonstrar domínio das stacks e boas práticas: monorepo tipado (`web/`, `api/`, `contracts/`), domínio com regras e transações, RBAC por papel (admin, manager, operator, viewer), frontend Next.js App Router moderno (RSC, Server Actions, Suspense, Parallel Routes), API Express em camadas, CI em Pull Requests e deploy separado (web na Vercel, API no Render, Postgres no Supabase).
+A solução resolve problemas comuns da operação diária — como divergências de saldo, falta de rastreabilidade nas movimentações e controle de acesso inadequado — entregando visibilidade completa para gestores e agilidade para a equipe operacional.
+
+Do ponto de vista de arquitetura, o sistema foi construído em monorepo tipado (`web/`, `api/`, `contracts/`), com regras de domínio protegidas por transações no banco de dados, controle de acesso baseado em papéis (**RBAC**: admin, manager, operator, viewer), frontend moderno em Next.js App Router (RSC, Server Actions, Suspense, Parallel Routes), API Express em camadas, integração contínua em Pull Requests e deploy independente em nuvem (web na Vercel, API no Render e PostgreSQL no Supabase).
 
 O detalhamento do padrão de páginas e do BFF no frontend está em [web/README.md](web/README.md). A organização da API está em [api/README.md](api/README.md).
 
